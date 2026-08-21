@@ -309,42 +309,9 @@ All visualizations are saved in the `figures/` directory as high-resolution PNG 
 | **Utilities** | re, time, warnings |
 
 See [`requirements.txt`](requirements.txt) for complete list with versions.
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Here's how you can help:
-
-1. **Fork** the repository
-2. **Create** a feature branch (`git checkout -b feature/AmazingFeature`)
-3. **Commit** your changes (`git commit -m 'Add some AmazingFeature'`)
-4. **Push** to the branch (`git push origin feature/AmazingFeature`)
-5. **Open** a Pull Request
-
-### Areas for Contribution
-- [ ] Add more cities to the dataset
-- [ ] Implement time-series analysis (if historical data available)
-- [ ] Create interactive dashboards (Plotly, Dash)
-- [ ] Add machine learning predictive models
-- [ ] Improve scraping efficiency
-- [ ] Translate to English/Armenian bilingual
-
----
-
-## 📞 Contact
-
-For questions, suggestions, or collaboration opportunities:
-
-- 📧 Email: stepanyaniren@gmail.com
-- 🐛 Issues: [GitHub Issues](https://github.com/IrenStepanyan/Armenian-Kindergarten-Analysis-ML/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/IrenStepanyan/Armenian-Kindergarten-Analysis-ML/discussions)
-
 ---
 
 <div align="center">
-
-**Made with ❤️ in Armenia 🇦🇲**
 
 [⬆ Back to Top](#-armenian-kindergarten-multi-city-analysis)
 
